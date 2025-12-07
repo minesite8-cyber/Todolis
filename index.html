@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modern Todo — Android WebView</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <div class="container" id="app">
+    <header>
+      <h1>Modern Todo — To'liq</h1>
+      <div class="controls">
+        <button class="theme-btn" id="themeToggle">Dark</button>
+      </div>
+    </header>
+
+    <div class="input-row">
+      <input id="taskInput" placeholder="Yangi vazifa qo'shing..." />
+      <button class="add-btn" id="addBtn">Qo'shish</button>
+    </div>
+
+    <div class="list" id="taskList"></div>
+
+    <footer>
+      <div id="count">0 vazifa</div>
+      <div>
+        <button class="theme-btn" id="clearAll">Hammasini o'chirish</button>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
